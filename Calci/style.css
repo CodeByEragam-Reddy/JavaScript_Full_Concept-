@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+body{
+    background-color: aquamarine;
+    text-align: center;
+}
+
+.calci-btn{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.calci{
+    width: 32%;
+    background-color: white;
+    padding: 10px;
+    margin: auto;
+    border-radius: 8px;
+}
+
+.calci-btn button{
+    width: 3rem;
+    height: 2rem;
+}
+.calci input{
+    padding: 6px;
+    margin-bottom: 5px;
+}
+
+button:hover{
+    color: greenyellow;
+}
+
+/* #cancel:hover{
+    background-color: rgb(12, 224, 37);
+    
+    
+}
+#remove:hover{
+    background-color: rgb(13, 228, 17);
+}
+#equals:hover{
+    background-color: rgb(27, 227, 17);
+} */
+
+#cancel{
+    background-color: orange;  
+}
+#remove{
+    background-color: orange;
+}
+#equals{
+    background-color: orange;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events with Timing Funtion</title>
+    <script src="./SetTimeout.js"></script>
+    <script src="./SetIntervels.js"></script>
+</head>
+<body>
+    <h3>single setTimeout funtion and clearTimeout funtion</h3>
+    <!-- first para inbulit call a funtion "h()" no need to call again  -->
+     <!-- second para indicates timing in millisec -->
+    <button onclick="a = setTimeout(example1 , 1000)"> start</button>
+    <!-- stop the funtion -->
+    <button onclick="clearTimeout(a)"> stop</button>
+
+    <h3>creating multiple setTimeout funtion and clearTimeout funtion</h3>
+    <!-- multiple setTimeout is there so write in js file -->
+     <button onclick="b=setTimeout(example2,1000)"> start</button>
+     <button onclick="clearTimeout(b)">stop</button>
+
+    <h3>setIntervels</h3>
+    <button onclick="a=setInterval(num1,1000)">start</button>
+    <button onclick="clearInterval(a)"> stop</button>
+    <button onclick="resetnum()">Reset</button>
+</body>
+</html>
